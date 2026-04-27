@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inner Earth Regions — Agartha, Shambhala & Underground Entrances</title>
+  <meta name="description" content="Explore Inner Earth regions and civilizations — Agartha, Shambhala, Patala, Agharti, and documented underworld entrance points worldwide.">
+  
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/map.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🗺️</text></svg>">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="navbar-brand">
+        <span class="brand-icon">🌍</span>
+        <span>Inner Earth</span>
+      </a>
+      <div class="navbar-links" id="navbar-links">
+        <a href="index.html">Home</a>
+        <a href="creatures.html">Creatures</a>
+        <a href="regions.html" class="active">Regions</a>
+        <a href="cultures.html">Cultures</a>
+        <a href="sources.html">Sources</a>
+      </div>
+      <div class="navbar-actions">
+        <button class="search-toggle" id="search-toggle" aria-label="Search">🔍</button>
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">☀️</button>
+        <button class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Menu">☰</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Search Overlay -->
+  <div class="search-overlay" id="search-overlay">
+    <div class="search-box">
+      <div class="search-input-wrapper">
+        <span class="search-icon">🔍</span>
+        <input type="text" id="search-input" class="search-input" placeholder="Search creatures, regions, cultures..." autocomplete="off">
+        <button class="search-close" id="search-close">✕</button>
+      </div>
+      <div class="search-results" id="search-results">
+        <div class="search-no-results">Type at least 2 characters to search...</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <main>
+    <!-- Page Header -->
+    <section class="page-header fade-in-up">
+      <div class="container">
+        <h1>Inner Earth <span class="accent">Regions</span></h1>
+        <p>Legendary civilizations, spiritual heartlands, and documented entrance points to the world within</p>
+      </div>
+    </section>
+
+    <!-- Interactive Map -->
+    <section class="map-section">
+      <div class="container">
+        <div class="map-container fade-in-up">
+          <div class="map-header">
+            <h3>🗺️ Entrance & Region Map</h3>
+            <div class="map-legend">
+              <div class="map-legend-item">
+                <span class="map-legend-dot entrance"></span> Entrance
+              </div>
+              <div class="map-legend-item">
+                <span class="map-legend-dot region"></span> Region
+              </div>
+              <div class="map-legend-item">
+                <span class="map-legend-dot cave"></span> Cave Site
+              </div>
+            </div>
+          </div>
+          
+          <div class="map-svg-wrapper">
+            <svg viewBox="0 0 1000 500" xmlns="http://www.w3.org/2000/svg">
+              <!-- Ocean background -->
+              <rect width="1000" height="500" fill="var(--bg-secondary)"/>
+              
+              <!-- Continents (simplified) -->
+              <!-- North America -->
+              <path class="map-continent" d="M80,60 L140,50 L200,55 L240,80 L260,120 L270,160 L260,200 L240,230 L220,250 L200,260 L180,240 L160,220 L140,200 L120,180 L100,150 L80,120 Z" />
+              <!-- South America -->
+              <path class="map-continent" d="M200,270 L230,260 L260,280 L280,320 L290,370 L280,410 L260,440 L240,450 L220,430 L210,400 L200,360 L190,320 L195,290 Z" />
+              <!-- Europe -->
+              <path class="map-continent" d="M440,70 L470,60 L500,65 L520,80 L530,100 L520,120 L500,130 L480,125 L460,115 L445,100 L440,85 Z" />
+              <!-- Africa -->
+              <path class="map-continent" d="M460,140 L490,130 L520,140 L540,170 L550,210 L545,260 L530,310 L510,350 L490,370 L470,360 L460,330 L450,290 L445,250 L450,210 L455,170 Z" />
+              <!-- Asia -->
+              <path class="map-continent" d="M540,50 L600,40 L660,45 L720,55 L760,70 L790,90 L800,120 L790,150 L770,170 L740,180 L710,175 L680,170 L650,160 L620,150 L590,140 L560,130 L540,110 L535,80 Z" />
+              <!-- India -->
+              <path class="map-continent" d="M650,170 L670,165 L685,180 L690,210 L680,240 L665,250 L650,240 L645,210 L648,185 Z" />
+              <!-- Southeast Asia -->
+              <path class="map-continent" d="M740,180 L770,175 L790,190 L800,220 L790,250 L770,260 L750,250 L740,230 L738,200 Z" />
+              <!-- Australia -->
+              <path class="map-continent" d="M790,310 L830,300 L860,310 L870,340 L860,370 L840,380 L810,375 L790,360 L785,335 Z" />
+              <!-- Antarctica hint -->
+              <path class="map-continent" d="M100,470 L250,465 L400,470 L550,465 L700,470 L850,465 L950,470 L950,500 L50,500 L50,470 Z" opacity="0.3"/>
+
+              <!-- Grid lines -->
+              <line x1="0" y1="250" x2="1000" y2="250" stroke="var(--border-color)" stroke-width="0.5" stroke-dasharray="4,4" opacity="0.3"/>
+              <line x1="500" y1="0" x2="500" y2="500" stroke="var(--border-color)" stroke-width="0.5" stroke-dasharray="4,4" opacity="0.3"/>
+
+              <!-- Map Markers -->
+              <!-- North Pole -->
+              <g class="map-marker" data-id="north-pole">
+                <circle cx="500" cy="20" r="5" fill="var(--accent-cyan)" opacity="0.8">
+                  <animate attributeName="r" values="4;7;4" dur="2s" repeatCount="indefinite"/>
+                  <animate attributeName="opacity" values="1;0.6;1" dur="2s" repeatCount="indefinite"/>
+                </circle>
+                <circle cx="500" cy="20" r="3" fill="var(--accent-cyan)"/>
+                <text x="500" y="38" text-anchor="middle" fill="var(--text-secondary)" font-size="9" font-family="var(--font-body)">North Pole</text>
+              </g>
+
+              <!-- South Pole -->
+              <g class="map-marker" data-id="south-pole">
+                <circle cx="500" cy="460" r="5" fill="var(--accent-cyan)" opacity="0.8">
+                  <animate attributeName="r" values="4;7;4" dur="2.5s" repeatCount="indefinite"/>
+                  <animate attributeName="opacity" values="1;0.6;1" dur="2.5s" repeatCount="indefinite"/>
+                </circle>
+                <circle cx="500" cy="460" r="3" fill="var(--accent-cyan)"/>
+                <text x="500" y="478" text-anchor="middle" fill="var(--text-secondary)" font-size="9" font-family="var(--font-body)">South Pole</text>
+              </g>
+
+              <!-- Andes Mountains -->
+              <g class="map-marker" data-id="andes">
+                <circle cx="240" cy="310" r="5" fill="var(--accent-cyan)" opacity="0.8">
+                  <animate attributeName="r" values="4;7;4" dur="2.2s" repeatCount="indefinite"/>
+                  <animate attributeName="opacity" values="1;0.6;1" dur="2.2s" repeatCount="indefinite"/>
+                </circle>
+                <circle cx="240" cy="310" r="3" fill="var(--accent-cyan)"/>
+                <text x="240" y="298" text-anchor="middle" fill="var(--text-secondary)" font-size="9" font-family="var(--font-body)">Andes</text>
+              </g>
+
+              <!-- Himalayas -->
+              <g class="map-marker" data-id="himalayas">
+                <circle cx="700" cy="165" r="5" fill="var(--accent-gold)" opacity="0.8">
+                  <animate attributeName="r" values="4;7;4" dur="1.8s" repeatCount="indefinite"/>
+                  <animate attributeName="opacity" values="1;0.6;1" dur="1.8s" repeatCount="indefinite"/>
+                </circle>
+                <circle cx="700" cy="165" r="3" fill="var(--accent-gold)"/>
+                <text x="700" y="153" text-anchor="middle" fill="var(--text-secondary)" font-size="9" font-family="var(--font-body)">Himalayas</text>
+              </g>
+
+              <!-- Great Lakes -->
+              <g class="map-marker" data-id="great-lakes">
+                <circle cx="190" cy="140" r="5" fill="var(--accent-cyan)" opacity="0.8">
+                  <animate attributeName="r" values="4;7;4" dur="2.3s" repeatCount="indefinite"/>
+                  <animate attributeName="opacity" values="1;0.6;1" dur="2.3s" repeatCount="indefinite"/>
+                </circle>
+                <circle cx="190" cy="140" r="3" fill="var(--accent-cyan)"/>
+                <text x="190" y="128" text-anchor="middle" fill="var(--text-secondary)" font-size="9" font-family="var(--font-body)">Great Lakes</text>
+              </g>
+
+              <!-- Derinkuyu -->
+              <g class="map-marker" data-id="derinkuyu">
+                <circle cx="530" cy="155" r="5" fill="var(--accent-emerald)" opacity="0.8">
+                  <animate attributeName="r" values="4;7;4" dur="2.1s" repeatCount="indefinite"/>
+                  <animate attributeName="opacity" values="1;0.6;1" dur="2.1s" repeatCount="indefinite"/>
+                </circle>
+                <circle cx="530" cy="155" r="3" fill="var(--accent-emerald)"/>
+                <text x="530" y="143" text-anchor="middle" fill="var(--text-secondary)" font-size="9" font-family="var(--font-body)">Derinkuyu</text>
+              </g>
+
+              <!-- Petralona -->
+              <g class="map-marker" data-id="petralona">
+                <circle cx="520" cy="165" r="4" fill="var(--accent-emerald)" opacity="0.8">
+                  <animate attributeName="r" values="3;6;3" dur="2.4s" repeatCount="indefinite"/>
+                  <animate attributeName="opacity" values="1;0.6;1" dur="2.4s" repeatCount="indefinite"/>
+                </circle>
+                <circle cx="520" cy="165" r="2.5" fill="var(--accent-emerald)"/>
+                <text x="540" y="175" text-anchor="start" fill="var(--text-secondary)" font-size="8" font-family="var(--font-body)">Petralona</text>
+              </g>
+
+              <!-- Denisova -->
+              <g class="map-marker" data-id="denisova">
+                <circle cx="720" cy="120" r="5" fill="var(--accent-emerald)" opacity="0.8">
+                  <animate attributeName="r" values="4;7;4" dur="1.9s" repeatCount="indefinite"/>
+                  <animate attributeName="opacity" values="1;0.6;1" dur="1.9s" repeatCount="indefinite"/>
+                </circle>
+                <circle cx="720" cy="120" r="3" fill="var(--accent-emerald)"/>
+                <text x="720" y="108" text-anchor="middle" fill="var(--text-secondary)" font-size="9" font-family="var(--font-body)">Denisova</text>
+              </g>
+
+              <!-- Agartha -->
+              <g class="map-marker" data-id="agartha">
+                <circle cx="690" cy="175" r="6" fill="var(--accent-gold)" opacity="0.9">
+                  <animate attributeName="r" values="5;9;5" dur="3s" repeatCount="indefinite"/>
+                  <animate attributeName="opacity" values="1;0.5;1" dur="3s" repeatCount="indefinite"/>
+                </circle>
+                <circle cx="690" cy="175" r="4" fill="var(--accent-gold)"/>
+                <text x="690" y="192" text-anchor="middle" fill="var(--accent-gold)" font-size="10" font-weight="bold" font-family="var(--font-body)">Agartha</text>
+              </g>
+
+              <!-- Shambhala -->
+              <g class="map-marker" data-id="shambhala">
+                <circle cx="670" cy="155" r="5" fill="var(--accent-gold)" opacity="0.8">
+                  <animate attributeName="r" values="4;7;4" dur="2.6s" repeatCount="indefinite"/>
+                  <animate attributeName="opacity" values="1;0.6;1" dur="2.6s" repeatCount="indefinite"/>
+                </circle>
+                <circle cx="670" cy="155" r="3" fill="var(--accent-gold)"/>
+                <text x="655" y="148" text-anchor="end" fill="var(--accent-gold)" font-size="9" font-family="var(--font-body)">Shambhala</text>
+              </g>
+            </svg>
+
+            <!-- Tooltip -->
+            <div class="map-tooltip" id="map-tooltip"></div>
+          </div>
+
+          <div class="map-info-panel">
+            <span class="info-icon">💡</span>
+            <span>Hover over or click markers to see details about each location</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Regions Grid -->
+    <section class="section">
+      <div class="container">
+        <div class="section-title fade-in-up">
+          <span class="icon">🏛️</span> Inner Earth Civilizations
+        </div>
+
+        <div class="grid-2">
+
+          <!-- Agartha -->
+          <div class="card region-card card-expandable card-shimmer fade-in-up stagger-1" id="agartha" onclick="toggleCard(this)">
+            <span class="card-icon">🏛️</span>
+            <span class="badge badge-gold">Central City</span>
+            <h3>Agartha</h3>
+            <p>The legendary central Inner Earth city/civilization located beneath the Himalayas, inhabited by enlightened beings.</p>
+            <div class="expand-indicator">
+              <span class="label">Show details</span>
+              <span class="arrow">▼</span>
+            </div>
+            <div class="card-details">
+              <ul>
+                <li>Central Inner Earth city/civilization</li>
+                <li>Located beneath the Himalayas according to Tibetan lore</li>
+                <li>Inhabited by enlightened beings (Masters)</li>
+                <li>Connected to Shambhala</li>
+                <li>Entry points near North and South Poles</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Shambhala -->
+          <div class="card region-card card-expandable card-shimmer fade-in-up stagger-2" id="shambhala" onclick="toggleCard(this)">
+            <span class="card-icon">🕉️</span>
+            <span class="badge badge-purple">Spiritual Hub</span>
+            <h3>Shambhala / Shamballa</h3>
+            <p>Spiritual heartland of Inner Earth — the vibrational hub for planetary consciousness.</p>
+            <div class="expand-indicator">
+              <span class="label">Show details</span>
+              <span class="arrow">▼</span>
+            </div>
+            <div class="card-details">
+              <ul>
+                <li>Spiritual heartland of Inner Earth</li>
+                <li>Vibrational hub for planetary consciousness</li>
+                <li>Connected to various underground entrances</li>
+                <li>Ancient wisdom keepers protect it</li>
+                <li>Described in Tibetan Buddhist traditions</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Patala -->
+          <div class="card region-card card-expandable card-shimmer fade-in-up stagger-3" id="patala" onclick="toggleCard(this)">
+            <span class="card-icon">🔱</span>
+            <span class="badge badge-emerald">Subterranean Realm</span>
+            <h3>Patala</h3>
+            <p>Hindu subterranean realm below Mount Meru, inhabited by ancient civilizations and spiritual beings.</p>
+            <div class="expand-indicator">
+              <span class="label">Show details</span>
+              <span class="arrow">▼</span>
+            </div>
+            <div class="card-details">
+              <ul>
+                <li>Hindu subterranean realm below Mount Meru</li>
+                <li>Inhabited by ancient civilizations</li>
+                <li>Connected to Lemurian energy lines</li>
+                <li>Various spiritual beings and teachers reside there</li>
+                <li>Described in Hindu Upanishads</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Agharti -->
+          <div class="card region-card card-expandable card-shimmer fade-in-up stagger-4" id="agharti" onclick="toggleCard(this)">
+            <span class="card-icon">🏔️</span>
+            <span class="badge badge-cyan">Underground Civilization</span>
+            <h3>Agharti</h3>
+            <p>Tibetan underground civilization with entry through Himalayan mountains, guarded by ancient masters.</p>
+            <div class="expand-indicator">
+              <span class="label">Show details</span>
+              <span class="arrow">▼</span>
+            </div>
+            <div class="card-details">
+              <ul>
+                <li>Tibetan underground civilization</li>
+                <li>Entry through Himalayan mountains</li>
+                <li>Guardians maintain the entrance sites</li>
+                <li>Ancient masters of consciousness</li>
+                <li>Connected to broader Inner Earth network</li>
+              </ul>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Underworld Entrances -->
+    <section class="section">
+      <div class="container">
+        <div class="divider"></div>
+        <div class="section-title fade-in-up">
+          <span class="icon">🕳️</span> Underworld Entrances
+        </div>
+
+        <div class="grid-2">
+
+          <!-- Underworld Entrances -->
+          <div class="card region-card card-expandable card-shimmer fade-in-up stagger-1" id="underworld-entrances" onclick="toggleCard(this)">
+            <span class="card-icon">🕳️</span>
+            <span class="badge badge-orange">Entry Points</span>
+            <h3>Underworld Entrances</h3>
+            <p>Documented entry points to Inner Earth across the globe — from polar openings to mountain tunnels.</p>
+            <div class="expand-indicator">
+              <span class="label">Show details</span>
+              <span class="arrow">▼</span>
+            </div>
+            <div class="card-details">
+              <ul>
+                <li><strong>North Pole:</strong> Symmes Hole, various cave entrances</li>
+                <li><strong>South Pole:</strong> Byrd's claimed discoveries</li>
+                <li><strong>Andes Mountains:</strong> Various tunnel systems (Nazca Lines connections)</li>
+                <li><strong>Himalayas:</strong> Tibetan entry points</li>
+                <li><strong>Great Lakes region:</strong> Various underground claims</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Other Notable Regions -->
+          <div class="card region-card card-expandable card-shimmer fade-in-up stagger-2" id="notable-regions" onclick="toggleCard(this)">
+            <span class="card-icon">🗺️</span>
+            <span class="badge badge-rose">Historic Sites</span>
+            <h3>Other Notable Regions</h3>
+            <p>Additional underground sites with documented Inner Earth connections across the world.</p>
+            <div class="expand-indicator">
+              <span class="label">Show details</span>
+              <span class="arrow">▼</span>
+            </div>
+            <div class="card-details">
+              <ul>
+                <li><strong>Derinkuyu Underground City:</strong> Turkey — multi-level subterranean complex</li>
+                <li><strong>Petralona Cave:</strong> Greece — ancient hominid discoveries</li>
+                <li><strong>Denisova Cave:</strong> Siberia — mysterious genetic findings</li>
+                <li><strong>Lemurian Sites:</strong> Various Atlantic coast locations</li>
+                <li>Multiple undocumented cave systems worldwide</li>
+              </ul>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Location List -->
+    <section class="section">
+      <div class="container">
+        <div class="divider"></div>
+        <div class="section-title fade-in-up">
+          <span class="icon">📍</span> All Locations
+        </div>
+        <div class="location-list fade-in-up">
+          <div class="location-item" data-id="north-pole">
+            <span class="loc-icon">❄️</span>
+            <div class="loc-content">
+              <h4>North Pole</h4>
+              <p>Symmes Hole, various cave entrances</p>
+              <span class="loc-type entrance">Entrance Point</span>
+            </div>
+          </div>
+          <div class="location-item" data-id="south-pole">
+            <span class="loc-icon">🧊</span>
+            <div class="loc-content">
+              <h4>South Pole</h4>
+              <p>Byrd's claimed discoveries</p>
+              <span class="loc-type entrance">Entrance Point</span>
+            </div>
+          </div>
+          <div class="location-item" data-id="andes">
+            <span class="loc-icon">🏔️</span>
+            <div class="loc-content">
+              <h4>Andes Mountains</h4>
+              <p>Various tunnel systems (Nazca Lines connections)</p>
+              <span class="loc-type entrance">Entrance Point</span>
+            </div>
+          </div>
+          <div class="location-item" data-id="himalayas">
+            <span class="loc-icon">🕉️</span>
+            <div class="loc-content">
+              <h4>Himalayas</h4>
+              <p>Tibetan entry points to Agartha & Agharti</p>
+              <span class="loc-type entrance">Entrance Point</span>
+            </div>
+          </div>
+          <div class="location-item" data-id="great-lakes">
+            <span class="loc-icon">🌊</span>
+            <div class="loc-content">
+              <h4>Great Lakes Region</h4>
+              <p>Various underground claims</p>
+              <span class="loc-type entrance">Entrance Point</span>
+            </div>
+          </div>
+          <div class="location-item" data-id="derinkuyu">
+            <span class="loc-icon">🏛️</span>
+            <div class="loc-content">
+              <h4>Derinkuyu, Turkey</h4>
+              <p>Multi-level subterranean complex</p>
+              <span class="loc-type cave">Cave Site</span>
+            </div>
+          </div>
+          <div class="location-item" data-id="petralona">
+            <span class="loc-icon">🦴</span>
+            <div class="loc-content">
+              <h4>Petralona Cave, Greece</h4>
+              <p>Ancient hominid discoveries</p>
+              <span class="loc-type cave">Cave Site</span>
+            </div>
+          </div>
+          <div class="location-item" data-id="denisova">
+            <span class="loc-icon">🔬</span>
+            <div class="loc-content">
+              <h4>Denisova Cave, Siberia</h4>
+              <p>Mysterious genetic findings</p>
+              <span class="loc-type cave">Cave Site</span>
+            </div>
+          </div>
+          <div class="location-item" data-id="agartha">
+            <span class="loc-icon">🏛️</span>
+            <div class="loc-content">
+              <h4>Agartha</h4>
+              <p>Central Inner Earth civilization beneath Himalayas</p>
+              <span class="loc-type region">Inner Earth Region</span>
+            </div>
+          </div>
+          <div class="location-item" data-id="shambhala">
+            <span class="loc-icon">🕉️</span>
+            <div class="loc-content">
+              <h4>Shambhala</h4>
+              <p>Spiritual heartland of Inner Earth</p>
+              <span class="loc-type region">Inner Earth Region</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">🌍 Inner Earth</div>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="creatures.html">Creatures</a>
+          <a href="regions.html">Regions</a>
+          <a href="cultures.html">Cultures</a>
+          <a href="sources.html">Sources</a>
+        </div>
+      </div>
+      <div class="footer-copy">
+        <p>Compiled from underground information networks. For educational and research purposes.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/shared.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/navbar.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/map.js"></script>
+  <script>
+    function toggleCard(el) {
+      el.classList.toggle('expanded');
+      const label = el.querySelector('.expand-indicator .label');
+      if (el.classList.contains('expanded')) {
+        label.textContent = 'Hide details';
+      } else {
+        label.textContent = 'Show details';
+      }
+    }
+
+    // Handle hash links
+    document.addEventListener('DOMContentLoaded', () => {
+      if (window.location.hash) {
+        const target = document.querySelector(window.location.hash);
+        if (target && target.classList.contains('card-expandable')) {
+          target.classList.add('expanded');
+          setTimeout(() => {
+            target.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          }, 300);
+        }
+      }
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inner Earth — Creatures, Regions & Cultures</title>
+  <meta name="description" content="Explore the mysterious world beneath our feet — Inner Earth creatures, ancient civilizations, and spiritual practices documented across underground information networks.">
+  
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌍</text></svg>">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="navbar-brand">
+        <span class="brand-icon">🌍</span>
+        <span>Inner Earth</span>
+      </a>
+      <div class="navbar-links" id="navbar-links">
+        <a href="index.html" class="active">Home</a>
+        <a href="creatures.html">Creatures</a>
+        <a href="regions.html">Regions</a>
+        <a href="cultures.html">Cultures</a>
+        <a href="sources.html">Sources</a>
+      </div>
+      <div class="navbar-actions">
+        <button class="search-toggle" id="search-toggle" aria-label="Search">🔍</button>
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">☀️</button>
+        <button class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Menu">☰</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Search Overlay -->
+  <div class="search-overlay" id="search-overlay">
+    <div class="search-box">
+      <div class="search-input-wrapper">
+        <span class="search-icon">🔍</span>
+        <input type="text" id="search-input" class="search-input" placeholder="Search creatures, regions, cultures..." autocomplete="off">
+        <button class="search-close" id="search-close">✕</button>
+      </div>
+      <div class="search-results" id="search-results">
+        <div class="search-no-results">Type at least 2 characters to search...</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-bg"></div>
+      <div class="hero-stars starfield"></div>
+      <div class="nebula nebula-1"></div>
+      <div class="nebula nebula-2"></div>
+      <div class="nebula nebula-3"></div>
+      <div class="hero-content page-enter">
+        <h1>Journey Into the <span class="glow">Inner Earth</span></h1>
+        <p class="subtitle">Explore the mysterious world beneath our feet — from ancient civilizations and enlightened beings to hidden entrances and spiritual practices that connect us to realms within our own planet.</p>
+        <div class="hero-actions">
+          <a href="creatures.html" class="btn btn-primary">🧬 Explore Creatures</a>
+          <a href="regions.html" class="btn btn-outline">🗺️ Discover Regions</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Overview Section -->
+    <section class="section">
+      <div class="container">
+        <div class="page-header fade-in-up">
+          <h1>Explore the <span class="accent">Unknown</span></h1>
+          <p>Dive into three interconnected dimensions of Inner Earth knowledge</p>
+        </div>
+
+        <div class="overview-grid">
+          <!-- Creatures Card -->
+          <a href="creatures.html" class="overview-card creatures fade-in-up stagger-1 card-shimmer">
+            <span class="card-emoji">🧬</span>
+            <h3>Creatures & Beings</h3>
+            <p>From the enigmatic Tall Whites to ancient Reptilian hybrids — discover the diverse beings documented within Inner Earth realms.</p>
+            <span class="card-link">Explore Creatures →</span>
+          </a>
+
+          <!-- Regions Card -->
+          <a href="regions.html" class="overview-card regions fade-in-up stagger-2 card-shimmer">
+            <span class="card-emoji">🗺️</span>
+            <h3>Regions & Entrances</h3>
+            <p>Agartha, Shambhala, Patala — explore the legendary civilizations and documented entrance points to the world within.</p>
+            <span class="card-link">Discover Regions →</span>
+          </a>
+
+          <!-- Cultures Card -->
+          <a href="cultures.html" class="overview-card cultures fade-in-up stagger-3 card-shimmer">
+            <span class="card-emoji">🧙</span>
+            <h3>Cultures & Practices</h3>
+            <p>Ancient Masters, Nommo beings, Vril energy — learn about the cultures and spiritual practices of Inner Earth inhabitants.</p>
+            <span class="card-link">Learn Cultures →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Section -->
+    <section class="section">
+      <div class="container">
+        <div class="divider"></div>
+        <div class="page-header fade-in-up">
+          <h1>Key <span class="accent">Highlights</span></h1>
+          <p>Notable entries from across the Inner Earth compilation</p>
+        </div>
+
+        <div class="grid-3">
+          <div class="card creature-card fade-in-up stagger-1">
+            <span class="card-icon">👤</span>
+            <span class="badge badge-cyan">Humanoid</span>
+            <h3>Tall Whites</h3>
+            <p>Pale-skinned beings standing 8+ feet tall, documented by Emery Smith at underground facilities in New Mexico. Distinct from Grey aliens — more sophisticated and benevolent.</p>
+          </div>
+
+          <div class="card region-card fade-in-up stagger-2">
+            <span class="card-icon">🏛️</span>
+            <span class="badge badge-gold">Central City</span>
+            <h3>Agartha</h3>
+            <p>The legendary central Inner Earth civilization located beneath the Himalayas, inhabited by enlightened beings and connected to Shambhala through spiritual pathways.</p>
+          </div>
+
+          <div class="card culture-card fade-in-up stagger-3">
+            <span class="card-icon">🧙</span>
+            <span class="badge badge-purple">Spiritual</span>
+            <h3>Ancient Masters</h3>
+            <p>High-level spiritual beings who guide human evolution and maintain inner earth technologies. Documented across multiple contactee accounts and ancient traditions.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="section">
+      <div class="container">
+        <div class="divider"></div>
+        <div class="grid-4 fade-in-up">
+          <div style="text-align: center; padding: 24px;">
+            <div style="font-size: 2.5rem; font-weight: 800; color: var(--accent-cyan); text-shadow: var(--glow-cyan);">6</div>
+            <div style="font-size: 0.9rem; color: var(--text-secondary); margin-top: 4px;">Creature Types</div>
+          </div>
+          <div style="text-align: center; padding: 24px;">
+            <div style="font-size: 2.5rem; font-weight: 800; color: var(--accent-gold); text-shadow: var(--glow-gold);">6</div>
+            <div style="font-size: 0.9rem; color: var(--text-secondary); margin-top: 4px;">Inner Regions</div>
+          </div>
+          <div style="text-align: center; padding: 24px;">
+            <div style="font-size: 2.5rem; font-weight: 800; color: var(--accent-purple); text-shadow: var(--glow-purple);">5</div>
+            <div style="font-size: 0.9rem; color: var(--text-secondary); margin-top: 4px;">Cultures</div>
+          </div>
+          <div style="text-align: center; padding: 24px;">
+            <div style="font-size: 2.5rem; font-weight: 800; color: var(--accent-emerald);">8+</div>
+            <div style="font-size: 0.9rem; color: var(--text-secondary); margin-top: 4px;">Entrance Points</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">🌍 Inner Earth</div>
+        <div class="footer-links">
+          <a href="creatures.html">Creatures</a>
+          <a href="regions.html">Regions</a>
+          <a href="cultures.html">Cultures</a>
+          <a href="sources.html">Sources</a>
+        </div>
+      </div>
+      <div class="footer-copy">
+        <p>Compiled from underground information networks. For educational and research purposes.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/shared.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/navbar.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/animations.js"></script>
+</body>
+</html>

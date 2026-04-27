@@ -1,0 +1,89 @@
+/* ============================================
+   INNER EARTH — CSS Custom Properties & Themes
+   ============================================ */
+
+:root {
+  /* ── Dark Theme (Default) ── */
+  --bg-primary: #0a0a1a;
+  --bg-secondary: #111133;
+  --bg-tertiary: #1a1a4e;
+  --bg-card: #12123a;
+  --bg-card-hover: #1c1c52;
+  --bg-overlay: rgba(10, 10, 26, 0.85);
+
+  --text-primary: #e8e8f0;
+  --text-secondary: #a0a0c0;
+  --text-muted: #6a6a8a;
+  --text-heading: #f0f0ff;
+
+  --accent-cyan: #00d4ff;
+  --accent-gold: #ffd700;
+  --accent-purple: #a855f7;
+  --accent-emerald: #34d399;
+  --accent-rose: #f472b6;
+  --accent-orange: #fb923c;
+
+  --glow-cyan: 0 0 20px rgba(0, 212, 255, 0.3);
+  --glow-gold: 0 0 20px rgba(255, 215, 0, 0.3);
+  --glow-purple: 0 0 20px rgba(168, 85, 247, 0.3);
+
+  --border-color: rgba(100, 100, 200, 0.15);
+  --border-glow: rgba(0, 212, 255, 0.3);
+
+  --navbar-bg: rgba(10, 10, 26, 0.95);
+  --navbar-border: rgba(100, 100, 200, 0.2);
+
+  --shadow-card: 0 4px 24px rgba(0, 0, 0, 0.4);
+  --shadow-card-hover: 0 8px 40px rgba(0, 212, 255, 0.15);
+
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-full: 9999px;
+
+  --font-heading: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --font-body: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --font-mono: 'Cascadia Code', 'Fira Code', monospace;
+
+  --transition-fast: 0.15s ease;
+  --transition-normal: 0.3s ease;
+  --transition-slow: 0.5s ease;
+
+  --max-width: 1200px;
+  --navbar-height: 64px;
+}
+
+/* ── Light Theme ── */
+[data-theme="light"] {
+  --bg-primary: #f0f0f8;
+  --bg-secondary: #e8e8f4;
+  --bg-tertiary: #dddde8;
+  --bg-card: #ffffff;
+  --bg-card-hover: #f5f5ff;
+  --bg-overlay: rgba(240, 240, 248, 0.9);
+
+  --text-primary: #1a1a2e;
+  --text-secondary: #4a4a6a;
+  --text-muted: #8a8aa0;
+  --text-heading: #0a0a1a;
+
+  --accent-cyan: #0099cc;
+  --accent-gold: #cc9900;
+  --accent-purple: #7c3aed;
+  --accent-emerald: #059669;
+  --accent-rose: #db2777;
+  --accent-orange: #ea580c;
+
+  --glow-cyan: 0 0 15px rgba(0, 153, 204, 0.2);
+  --glow-gold: 0 0 15px rgba(204, 153, 0, 0.2);
+  --glow-purple: 0 0 15px rgba(124, 58, 237, 0.2);
+
+  --border-color: rgba(100, 100, 150, 0.2);
+  --border-glow: rgba(0, 153, 204, 0.3);
+
+  --navbar-bg: rgba(240, 240, 248, 0.95);
+  --navbar-border: rgba(100, 100, 150, 0.2);
+
+  --shadow-card: 0 4px 24px rgba(0, 0, 0, 0.08);
+  --shadow-card-hover: 0 8px 40px rgba(0, 153, 204, 0.1);
+}

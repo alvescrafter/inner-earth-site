@@ -1,0 +1,191 @@
+/* ============================================
+   INNER EARTH — Responsive Design
+   ============================================ */
+
+/* ── Tablet (768px) ── */
+@media (max-width: 768px) {
+  .container {
+    padding: 0 16px;
+  }
+
+  /* Navbar */
+  .navbar-links {
+    display: none;
+    position: fixed;
+    top: var(--navbar-height);
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: var(--navbar-bg);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    z-index: 999;
+  }
+
+  .navbar-links.mobile-open {
+    display: flex;
+  }
+
+  .navbar-links a {
+    font-size: 1.2rem;
+    padding: 12px 24px;
+  }
+
+  .mobile-menu-toggle {
+    display: flex;
+  }
+
+  /* Hero */
+  .hero {
+    min-height: 60vh;
+    padding: 60px 16px;
+  }
+
+  .hero-content h1 {
+    font-size: clamp(2rem, 5vw, 3rem);
+  }
+
+  /* Grids */
+  .grid-3 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .grid-4 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .overview-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  /* Page Header */
+  .page-header {
+    padding: 40px 0 24px;
+  }
+
+  .page-header h1 {
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
+  }
+
+  /* Cards */
+  .card {
+    padding: 20px;
+  }
+
+  /* Map */
+  .map-legend {
+    display: none;
+  }
+
+  .location-list {
+    grid-template-columns: 1fr;
+  }
+
+  /* Footer */
+  .footer-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer-links {
+    justify-content: center;
+  }
+}
+
+/* ── Mobile (480px) ── */
+@media (max-width: 480px) {
+  .container {
+    padding: 0 12px;
+  }
+
+  .hero {
+    min-height: 50vh;
+    padding: 40px 12px;
+  }
+
+  .hero-content h1 {
+    font-size: 1.8rem;
+  }
+
+  .hero-content .subtitle {
+    font-size: 0.95rem;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .grid-2 {
+    grid-template-columns: 1fr;
+  }
+
+  .grid-3 {
+    grid-template-columns: 1fr;
+  }
+
+  .grid-4 {
+    grid-template-columns: 1fr;
+  }
+
+  .page-header h1 {
+    font-size: 1.6rem;
+  }
+
+  .page-header p {
+    font-size: 0.95rem;
+  }
+
+  .section-title {
+    font-size: 1.2rem;
+  }
+
+  .card {
+    padding: 16px;
+  }
+
+  .card h3 {
+    font-size: 1.1rem;
+  }
+
+  .search-box {
+    width: 95%;
+  }
+
+  .search-overlay {
+    padding-top: 80px;
+  }
+
+  .map-container {
+    border-radius: var(--radius-md);
+  }
+
+  .map-header {
+    padding: 12px 16px;
+  }
+
+  .map-info-panel {
+    padding: 12px 16px;
+  }
+}
+
+/* ── Large Desktop (1400px+) ── */
+@media (min-width: 1400px) {
+  :root {
+    --max-width: 1320px;
+  }
+
+  .overview-grid {
+    gap: 32px;
+  }
+}

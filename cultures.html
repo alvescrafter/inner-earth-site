@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inner Earth Cultures — Ancient Masters, Nommo, Vril & Meditation</title>
+  <meta name="description" content="Explore Inner Earth cultures and beings — Ancient Masters, Dwarfs, Giants, Nommo, Vril beings, and spiritual meditation practices.">
+  
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧙</text></svg>">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="navbar-brand">
+        <span class="brand-icon">🌍</span>
+        <span>Inner Earth</span>
+      </a>
+      <div class="navbar-links" id="navbar-links">
+        <a href="index.html">Home</a>
+        <a href="creatures.html">Creatures</a>
+        <a href="regions.html">Regions</a>
+        <a href="cultures.html" class="active">Cultures</a>
+        <a href="sources.html">Sources</a>
+      </div>
+      <div class="navbar-actions">
+        <button class="search-toggle" id="search-toggle" aria-label="Search">🔍</button>
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">☀️</button>
+        <button class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Menu">☰</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Search Overlay -->
+  <div class="search-overlay" id="search-overlay">
+    <div class="search-box">
+      <div class="search-input-wrapper">
+        <span class="search-icon">🔍</span>
+        <input type="text" id="search-input" class="search-input" placeholder="Search creatures, regions, cultures..." autocomplete="off">
+        <button class="search-close" id="search-close">✕</button>
+      </div>
+      <div class="search-results" id="search-results">
+        <div class="search-no-results">Type at least 2 characters to search...</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <main>
+    <!-- Page Header -->
+    <section class="page-header fade-in-up">
+      <div class="container">
+        <h1>Inner Earth <span class="accent">Cultures</span></h1>
+        <p>Ancient beings, spiritual lineages, and meditation practices that connect humanity to the world within</p>
+      </div>
+    </section>
+
+    <!-- Cultures Grid -->
+    <section class="section">
+      <div class="container">
+        <div class="section-title fade-in-up">
+          <span class="icon">🧙</span> Beings & Cultures
+        </div>
+
+        <div class="grid-2">
+
+          <!-- Ancient Masters -->
+          <div class="card culture-card card-expandable card-shimmer fade-in-up stagger-1" id="ancient-masters" onclick="toggleCard(this)">
+            <span class="card-icon">🧙</span>
+            <span class="badge badge-purple">Spiritual</span>
+            <h3>Ancient Masters / Teachers</h3>
+            <p>High-level spiritual beings who guide human evolution and maintain inner earth technologies.</p>
+            <div class="expand-indicator">
+              <span class="label">Show details</span>
+              <span class="arrow">▼</span>
+            </div>
+            <div class="card-details">
+              <ul>
+                <li>High-level spiritual beings</li>
+                <li>Guide human evolution</li>
+                <li>Maintain inner earth technologies</li>
+                <li>Documented as contactees</li>
+                <li>Connected to ancient wisdom lineages</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Dwarfs -->
+          <div class="card culture-card card-expandable card-shimmer fade-in-up stagger-2" id="dwarfs" onclick="toggleCard(this)">
+            <span class="card-icon">🧝</span>
+            <span class="badge badge-emerald">Ancient Race</span>
+            <h3>Dwarfs / Small People</h3>
+            <p>Various mountain cultures claim dwarf inhabitants associated with underground entrances and ancient knowledge.</p>
+            <div class="expand-indicator">
+              <span class="label">Show details</span>
+              <span class="arrow">▼</span>
+            </div>
+            <div class="card-details">
+              <ul>
+                <li>Various mountain cultures claim dwarf inhabitants</li>
+                <li>Associated with underground entrances</li>
+                <li>Ancient knowledge keepers</li>
+                <li>Found in folklore across multiple continents</li>
+                <li>Guardians of hidden technologies</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Giants -->
+          <div class="card culture-card card-expandable card-shimmer fade-in-up stagger-3" id="giants" onclick="toggleCard(this)">
+            <span class="card-icon">🧍</span>
+            <span class="badge badge-gold">Giant Beings</span>
+            <h3>Giants in White Robes</h3>
+            <p>8+ feet tall beings connected to secret bases, often serving specific functions near entrance sites.</p>
+            <div class="expand-indicator">
+              <span class="label">Show details</span>
+              <span class="arrow">▼</span>
+            </div>
+            <div class="card-details">
+              <ul>
+                <li>8+ feet tall beings</li>
+                <li>Connected to secret bases</li>
+                <li>Often serve specific functions</li>
+                <li>Documented near entrance sites</li>
+                <li>Wear distinctive white robes</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Nommo -->
+          <div class="card culture-card card-expandable card-shimmer fade-in-up stagger-4" id="nommo" onclick="toggleCard(this)">
+            <span class="card-icon">🌊</span>
+            <span class="badge badge-cyan">Aquatic</span>
+            <h3>Nommo Beings</h3>
+            <p>Aquatic humanoid species associated with water energy centers and inner earth aquatic realms.</p>
+            <div class="expand-indicator">
+              <span class="label">Show details</span>
+              <span class="arrow">▼</span>
+            </div>
+            <div class="card-details">
+              <ul>
+                <li>Aquatic humanoid species</li>
+                <li>Associated with water energy centers</li>
+                <li>Ancient knowledge about consciousness</li>
+                <li>Connected to inner earth aquatic realms</li>
+                <li>Documented in Dogon mythology</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Vril -->
+          <div class="card culture-card card-expandable card-shimmer fade-in-up stagger-5" id="vril" onclick="toggleCard(this)">
+            <span class="card-icon">⚡</span>
+            <span class="badge badge-rose">Energy Beings</span>
+            <h3>Vril Beings</h3>
+            <p>Associated with ancient Atlantean technology and Vril energy sources with secret space program connections.</p>
+            <div class="expand-indicator">
+              <span class="label">Show details</span>
+              <span class="arrow">▼</span>
+            </div>
+            <div class="card-details">
+              <ul>
+                <li>Associated with ancient Atlantean technology</li>
+                <li>Connected to Vril energy sources</li>
+                <li>Secret space program connections</li>
+                <li>Advanced energy manipulation abilities</li>
+                <li>Linked to prehistoric civilizations</li>
+              </ul>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Meditation Section -->
+    <section class="section">
+      <div class="container">
+        <div class="divider"></div>
+        <div class="page-header fade-in-up">
+          <h1>Meditation & <span class="accent">Spiritual Practices</span></h1>
+          <p>Techniques and practices documented for accessing inner earth realms and connecting with ancient consciousness</p>
+        </div>
+
+        <div class="grid-3">
+
+          <!-- Meditation for Lift -->
+          <div class="card culture-card card-expandable card-shimmer fade-in-up stagger-1" id="meditation-lift" onclick="toggleCard(this)">
+            <span class="card-icon">🧘</span>
+            <span class="badge badge-purple">Meditation</span>
+            <h3>Meditation for "Lift"</h3>
+            <p>Specific meditation techniques to access inner earth realms and achieve dimensional transportation.</p>
+            <div class="expand-indicator">
+              <span class="label">Show details</span>
+              <span class="arrow">▼</span>
+            </div>
+            <div class="card-details">
+              <ul>
+                <li>Specific meditation techniques to access inner earth realms</li>
+                <li>Documented by Emery Smith as practical tools</li>
+                <li>Used for transportation between dimensions</li>
+                <li>Access points near inner earth caves</li>
+                <li>Requires focused intention and vibrational alignment</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Cave Meditation -->
+          <div class="card culture-card card-expandable card-shimmer fade-in-up stagger-2" id="cave-meditation" onclick="toggleCard(this)">
+            <span class="card-icon">🪨</span>
+            <span class="badge badge-emerald">Practice</span>
+            <h3>Cave Meditation</h3>
+            <p>Practice in sacred cave sites to align with planetary vibration centers and connect with inner earth consciousness.</p>
+            <div class="expand-indicator">
+              <span class="label">Show details</span>
+              <span class="arrow">▼</span>
+            </div>
+            <div class="card-details">
+              <ul>
+                <li>Practice in sacred cave sites</li>
+                <li>Align with planetary vibration centers</li>
+                <li>Connect with inner earth consciousness</li>
+                <li>Various entry point locations worldwide</li>
+                <li>Ancient tradition spanning multiple cultures</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Spiritual Growth -->
+          <div class="card culture-card card-expandable card-shimmer fade-in-up stagger-3" id="spiritual-growth" onclick="toggleCard(this)">
+            <span class="card-icon">🌟</span>
+            <span class="badge badge-gold">Growth</span>
+            <h3>Spiritual Growth Practices</h3>
+            <p>Transcendence through meditation, opening to dimensional realities, and harmonizing with inner earth energies.</p>
+            <div class="expand-indicator">
+              <span class="label">Show details</span>
+              <span class="arrow">▼</span>
+            </div>
+            <div class="card-details">
+              <ul>
+                <li>Transcendence through meditation</li>
+                <li>Opening to other dimensional realities</li>
+                <li>Connecting with ancient teacher lineages</li>
+                <li>Harmonizing with inner earth energies</li>
+                <li>Progressive stages of consciousness expansion</li>
+              </ul>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Connection Diagram -->
+    <section class="section">
+      <div class="container">
+        <div class="divider"></div>
+        <div class="section-title fade-in-up">
+          <span class="icon">🔗</span> Connections & Relationships
+        </div>
+
+        <div class="grid-3 fade-in-up">
+          <div class="card" style="text-align: center; border-color: rgba(168, 85, 247, 0.3);">
+            <div style="font-size: 2rem; margin-bottom: 12px;">🧙 ↔ 🏛️</div>
+            <h3 style="color: var(--accent-purple);">Masters & Agartha</h3>
+            <p>The Ancient Masters are said to reside within Agartha, serving as spiritual guides and guardians of the inner earth knowledge systems.</p>
+          </div>
+          <div class="card" style="text-align: center; border-color: rgba(0, 212, 255, 0.3);">
+            <div style="font-size: 2rem; margin-bottom: 12px;">🧘 ↔ 🕉️</div>
+            <h3 style="color: var(--accent-cyan);">Meditation & Shambhala</h3>
+            <p>Meditation practices serve as the bridge to Shambhala — the vibrational hub where consciousness connects with inner earth wisdom.</p>
+          </div>
+          <div class="card" style="text-align: center; border-color: rgba(255, 215, 0, 0.3);">
+            <div style="font-size: 2rem; margin-bottom: 12px;">⚡ ↔ 🔱</div>
+            <h3 style="color: var(--accent-gold);">Vril & Patala</h3>
+            <p>Vril energy sources are connected to the subterranean realm of Patala, where ancient Atlantean technologies are preserved.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">🌍 Inner Earth</div>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="creatures.html">Creatures</a>
+          <a href="regions.html">Regions</a>
+          <a href="cultures.html">Cultures</a>
+          <a href="sources.html">Sources</a>
+        </div>
+      </div>
+      <div class="footer-copy">
+        <p>Compiled from underground information networks. For educational and research purposes.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/shared.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/navbar.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/animations.js"></script>
+  <script>
+    function toggleCard(el) {
+      el.classList.toggle('expanded');
+      const label = el.querySelector('.expand-indicator .label');
+      if (el.classList.contains('expanded')) {
+        label.textContent = 'Hide details';
+      } else {
+        label.textContent = 'Show details';
+      }
+    }
+
+    // Handle hash links
+    document.addEventListener('DOMContentLoaded', () => {
+      if (window.location.hash) {
+        const target = document.querySelector(window.location.hash);
+        if (target && target.classList.contains('card-expandable')) {
+          target.classList.add('expanded');
+          setTimeout(() => {
+            target.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          }, 300);
+        }
+      }
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inner Earth Creatures — Tall Whites, Hybrids, Bigfoot & More</title>
+  <meta name="description" content="Explore documented Inner Earth creatures — Tall Whites, Hybrid beings, Bigfoot/Yeti types, Ape-Humanoids, Nordic beings, and Reptilians.">
+  
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧬</text></svg>">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="navbar-brand">
+        <span class="brand-icon">🌍</span>
+        <span>Inner Earth</span>
+      </a>
+      <div class="navbar-links" id="navbar-links">
+        <a href="index.html">Home</a>
+        <a href="creatures.html" class="active">Creatures</a>
+        <a href="regions.html">Regions</a>
+        <a href="cultures.html">Cultures</a>
+        <a href="sources.html">Sources</a>
+      </div>
+      <div class="navbar-actions">
+        <button class="search-toggle" id="search-toggle" aria-label="Search">🔍</button>
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">☀️</button>
+        <button class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Menu">☰</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Search Overlay -->
+  <div class="search-overlay" id="search-overlay">
+    <div class="search-box">
+      <div class="search-input-wrapper">
+        <span class="search-icon">🔍</span>
+        <input type="text" id="search-input" class="search-input" placeholder="Search creatures, regions, cultures..." autocomplete="off">
+        <button class="search-close" id="search-close">✕</button>
+      </div>
+      <div class="search-results" id="search-results">
+        <div class="search-no-results">Type at least 2 characters to search...</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <main>
+    <!-- Page Header -->
+    <section class="page-header fade-in-up">
+      <div class="container">
+        <h1>Inner Earth <span class="accent">Creatures</span></h1>
+        <p>Beings documented across underground information networks — from humanoid species to genetic hybrids and ancient hominids</p>
+      </div>
+    </section>
+
+    <!-- Creatures Grid -->
+    <section class="section">
+      <div class="container">
+        <div class="grid-2">
+
+          <!-- Tall Whites -->
+          <div class="card creature-card card-expandable card-shimmer fade-in-up stagger-1" id="tall-whites" onclick="toggleCard(this)">
+            <span class="card-icon">👤</span>
+            <span class="badge badge-cyan">Humanoid</span>
+            <h3>Tall Whites / White Aliens</h3>
+            <p>Pale-skinned humanoid beings with distinctive white eyes, often described as 8+ feet tall. Documented by Emery Smith during his time at underground facilities in New Mexico.</p>
+            <div class="expand-indicator">
+              <span class="label">Show details</span>
+              <span class="arrow">▼</span>
+            </div>
+            <div class="card-details">
+              <ul>
+                <li>Pale-skinned humanoid beings with distinctive white eyes</li>
+                <li>Often described as 8+ feet tall</li>
+                <li>Documented by Emery Smith during his time at underground facilities in New Mexico</li>
+                <li>Different from Grey aliens — more sophisticated and benevolent</li>
+                <li>Associated with secret bases and ancient knowledge</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Hybrid Creatures -->
+          <div class="card creature-card card-expandable card-shimmer fade-in-up stagger-2" id="hybrids" onclick="toggleCard(this)">
+            <span class="card-icon">🧬</span>
+            <span class="badge badge-purple">Genetic Hybrid</span>
+            <h3>Hybrid Creatures</h3>
+            <p>Genetic pairings between distinct species with humanoid and animal traits. Created through secret genetic engineering programs.</p>
+            <div class="expand-indicator">
+              <span class="label">Show details</span>
+              <span class="arrow">▼</span>
+            </div>
+            <div class="card-details">
+              <ul>
+                <li>Genetic pairings between distinct species (humanoid + animal traits)</li>
+                <li>Created through secret genetic engineering programs</li>
+                <li>Include "Slant of eyes" beings, reptilian-human hybrids</li>
+                <li>Some capable of flight or special abilities</li>
+                <li>Documented in Emery Smith's tissue sample analyses</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Bigfoot / Yeti -->
+          <div class="card creature-card card-expandable card-shimmer fade-in-up stagger-3" id="bigfoot-yeti" onclick="toggleCard(this)">
+            <span class="card-icon">🦍</span>
+            <span class="badge badge-emerald">Primate</span>
+            <h3>Bigfoot / Yeti Type Beings</h3>
+            <p>Large primate-like creatures (6-8+ feet) living in subterranean caves and tunnels. Connected to ancient mountain civilizations.</p>
+            <div class="expand-indicator">
+              <span class="label">Show details</span>
+              <span class="arrow">▼</span>
+            </div>
+            <div class="card-details">
+              <ul>
+                <li>Large primate-like creatures (6-8+ feet)</li>
+                <li>Live in subterranean caves and tunnels</li>
+                <li>Some described as wearing white robes</li>
+                <li>Connected to ancient mountain civilizations</li>
+                <li>Documented near Himalayan underground entrances</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Ape-Humanoid -->
+          <div class="card creature-card card-expandable card-shimmer fade-in-up stagger-4" id="ape-humanoid" onclick="toggleCard(this)">
+            <span class="card-icon">🐒</span>
+            <span class="badge badge-orange">Hominid</span>
+            <h3>Ape-Humanoid Beings</h3>
+            <p>Huge dark ape-like beings moving in underground caves. Ancient hominid species that evolved independently with advanced knowledge.</p>
+            <div class="expand-indicator">
+              <span class="label">Show details</span>
+              <span class="arrow">▼</span>
+            </div>
+            <div class="card-details">
+              <ul>
+                <li>Huge dark ape-like beings moving in underground caves</li>
+                <li>Described by Emery Smith as requiring meditation for "lift" (transportation)</li>
+                <li>Ancient hominid species that evolved independently</li>
+                <li>Some with advanced knowledge of inner earth technologies</li>
+                <li>Distinct from surface primates — separate evolutionary path</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Nordic Beings -->
+          <div class="card creature-card card-expandable card-shimmer fade-in-up stagger-5" id="nordic-beings" onclick="toggleCard(this)">
+            <span class="card-icon">✨</span>
+            <span class="badge badge-gold">Extraterrestrial</span>
+            <h3>Nordic Beings</h3>
+            <p>Tall, light-skinned humanoid aliens, often described as very benevolent and ancient. Associated with secret underground civilizations.</p>
+            <div class="expand-indicator">
+              <span class="label">Show details</span>
+              <span class="arrow">▼</span>
+            </div>
+            <div class="card-details">
+              <ul>
+                <li>Tall, light-skinned humanoid aliens</li>
+                <li>Often described as very benevolent and ancient</li>
+                <li>Associated with secret underground civilizations</li>
+                <li>Documented in multiple abduction accounts</li>
+                <li>Connected to ancient wisdom traditions</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Reptilian Beings -->
+          <div class="card creature-card card-expandable card-shimmer fade-in-up stagger-6" id="reptilian-beings" onclick="toggleCard(this)">
+            <span class="card-icon">🦎</span>
+            <span class="badge badge-rose">Reptilian</span>
+            <h3>Reptilian Beings</h3>
+            <p>Serpent-humanoid hybrids connected to secret space program projects. Some docile, some more aggressive. Linked to ancient underground temples.</p>
+            <div class="expand-indicator">
+              <span class="label">Show details</span>
+              <span class="arrow">▼</span>
+            </div>
+            <div class="card-details">
+              <ul>
+                <li>Serpent-humanoid hybrids</li>
+                <li>Connected to various secret space program projects</li>
+                <li>Some docile, some more aggressive</li>
+                <li>Linked to ancient underground temples</li>
+                <li>Multiple documented encounters and accounts</li>
+              </ul>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Classification Guide -->
+    <section class="section">
+      <div class="container">
+        <div class="divider"></div>
+        <div class="section-title fade-in-up">
+          <span class="icon">📊</span> Classification Guide
+        </div>
+        <div class="grid-3 fade-in-up">
+          <div class="card" style="text-align: center;">
+            <div style="font-size: 2rem; margin-bottom: 12px;">👤✨</div>
+            <h3 style="color: var(--accent-cyan);">Humanoid</h3>
+            <p>Bipedal, intelligent beings with human-like form — Tall Whites, Nordic beings, and related species.</p>
+          </div>
+          <div class="card" style="text-align: center;">
+            <div style="font-size: 2rem; margin-bottom: 12px;">🧬🦎</div>
+            <h3 style="color: var(--accent-purple);">Hybrid</h3>
+            <p>Genetically engineered combinations of species — reptilian-human hybrids and other cross-species beings.</p>
+          </div>
+          <div class="card" style="text-align: center;">
+            <div style="font-size: 2rem; margin-bottom: 12px;">🦍🐒</div>
+            <h3 style="color: var(--accent-emerald);">Hominid</h3>
+            <p>Ancient primate-like beings — Bigfoot, Yeti types, and ape-humanoids with independent evolutionary paths.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">🌍 Inner Earth</div>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="creatures.html">Creatures</a>
+          <a href="regions.html">Regions</a>
+          <a href="cultures.html">Cultures</a>
+          <a href="sources.html">Sources</a>
+        </div>
+      </div>
+      <div class="footer-copy">
+        <p>Compiled from underground information networks. For educational and research purposes.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/shared.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/navbar.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/animations.js"></script>
+  <script>
+    function toggleCard(el) {
+      el.classList.toggle('expanded');
+      const label = el.querySelector('.expand-indicator .label');
+      if (el.classList.contains('expanded')) {
+        label.textContent = 'Hide details';
+      } else {
+        label.textContent = 'Show details';
+      }
+    }
+
+    // Handle hash links for direct card navigation
+    document.addEventListener('DOMContentLoaded', () => {
+      if (window.location.hash) {
+        const target = document.querySelector(window.location.hash);
+        if (target && target.classList.contains('card-expandable')) {
+          target.classList.add('expanded');
+          setTimeout(() => {
+            target.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          }, 300);
+        }
+      }
+    });
+  </script>
+</body>
+</html>
